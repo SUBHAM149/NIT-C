@@ -4,7 +4,7 @@ b = 20
 sum = a + b
 print("Sum =", sum)
 
-Output:
+Output CHECK:
 ---------------
 Sum = 30
 addd
